@@ -1,0 +1,5 @@
+# 画像データ（容量が大きいため Git で管理しない。フォルダ維持用の .gitkeep だけ残す）
+Data/images/raw/*
+!Data/images/raw/.gitkeep
+Data/images/processed/*
+!Data/images/processed/.gitkeep
